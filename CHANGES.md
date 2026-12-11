@@ -2,6 +2,11 @@
 
 Unreleased
 
+- When ``show_envvar`` is enabled, the error hint for a missing or invalid
+  option names the environment variable derived from
+  :attr:`Context.auto_envvar_prefix`, the same name the help page shows.
+  {issue}`3914`
+
 - The old parser, deprecated in 8.2, is removed. {meth}`Command.parse_args`
   parses arguments directly. {issue}`2205`
 
